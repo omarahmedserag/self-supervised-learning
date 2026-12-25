@@ -1,0 +1,3 @@
+simclr_cifar10_demo_output/
+.ipynb_checkpoints/
+__pycache__/
